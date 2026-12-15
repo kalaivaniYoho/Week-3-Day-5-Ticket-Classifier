@@ -1,0 +1,11 @@
+text,label,actual,predicted,confidence,incorrect,reason
+"please help, delivery failed, need immediate help",category,Delivery,Delivery,0.27134161747820634,False,Correct prediction but relatively low confidence
+"good morning, delivery failed, need help soon",category,Delivery,Delivery,0.27539633974232713,False,Correct prediction but relatively low confidence
+"hello, delivery failed, need immediate help",category,Delivery,Delivery,0.27571976940815623,False,Correct prediction but relatively low confidence
+"hi team, delivery failed, need help soon",category,Delivery,Delivery,0.2782101189296129,False,Correct prediction but relatively low confidence
+"hello, tracking not updated, need help soon",category,Delivery,Delivery,0.2813994102858738,False,Correct prediction but relatively low confidence
+"good morning, tracking not updated, when possible",category,Delivery,Delivery,0.28734565991106287,False,Correct prediction but relatively low confidence
+"hi team, delivery failed, when possible",category,Delivery,Delivery,0.28999890335076867,False,Correct prediction but relatively low confidence
+"good morning, tracking not updated, please resolve today",category,Delivery,Delivery,0.29603465731682826,False,Correct prediction but relatively low confidence
+"hello, tracking not updated, no hurry",category,Delivery,Delivery,0.2972845363340875,False,Correct prediction but relatively low confidence
+"hi team, delivery failed, please resolve today",category,Delivery,Delivery,0.2999345200808113,False,Correct prediction but relatively low confidence

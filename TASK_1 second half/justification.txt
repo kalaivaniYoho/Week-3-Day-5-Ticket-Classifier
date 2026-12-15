@@ -1,0 +1,5 @@
+Both models achieved 100% accuracy and macro F1 on the validation and test sets.
+DistilBERT showed no accuracy improvement on this synthetic dataset.
+Logistic Regression requires less training time and computational resources.
+Its inference time is much lower, making it suitable for real-time ticket classification.
+Therefore, Logistic Regression is selected for deployment, although real customer data is needed to confirm performance.

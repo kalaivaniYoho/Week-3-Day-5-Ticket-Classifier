@@ -1,0 +1,5 @@
+Model,Split,Accuracy,Macro F1,Training time (s),Inference per ticket (ms)
+TF-IDF + Logistic Regression,Validation,1.0,1.0,0.2499,0.0538
+TF-IDF + Logistic Regression,Test,1.0,1.0,0.2499,0.0432
+DistilBERT,Validation,1.0,1.0,335.9881,39.7226
+DistilBERT,Test,1.0,1.0,335.9881,41.5298
