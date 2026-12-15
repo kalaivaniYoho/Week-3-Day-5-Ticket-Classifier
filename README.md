@@ -31,3 +31,9 @@ Run py test_api.py to execute all five API tests.
 The API returns category, priority and category confidence.
 Batch prediction is available through POST /predict-batch.
 All five API tests passed successfully.
+
+## GitHub
+Repository: https://github.com/kalaivaniYoho/Week-3-Day-5-Ticket-Classifier
+Pull Request: https://github.com/kalaivaniYoho/Week-3-Day-5-Ticket-Classifier/pull/1
+
+The complete DistilBERT model weights are included in the Google Drive submission.
