@@ -1,0 +1,421 @@
+text,category,priority
+"hello, forgot password, when possible",Account,Low
+"please help, charged twice, urgent please resolve",Billing,High
+"hello, unexpected charge, when possible",Billing,Low
+"good morning, charged twice, urgent please resolve",Billing,High
+"hi team, order delayed, need immediate help",Delivery,High
+"please help, incorrect payment, urgent please resolve",Billing,High
+"good morning, need product details, urgent please resolve",General,High
+"good morning, need product details, please resolve today",General,Medium
+"good morning, need policy details, need immediate help",General,High
+"hello, account locked, need immediate help",Account,High
+"please help, package missing, no hurry",Delivery,Low
+"good morning, need product details, need help soon",General,Medium
+"good morning, email not updated, need help soon",Account,Medium
+"please help, wrong invoice, urgent please resolve",Billing,High
+"hi team, wrong item received, need help soon",Delivery,Medium
+"hi team, upload failed, need immediate help",Technical,High
+"good morning, tracking not updated, need help soon",Delivery,Medium
+"please help, email not updated, urgent please resolve",Account,High
+"hello, refund not received, no hurry",Billing,Low
+"hello, password reset failed, need help soon",Account,Medium
+"good morning, wrong invoice, need help soon",Billing,Medium
+"please help, need subscription information, urgent please resolve",General,High
+"hello, need subscription information, please resolve today",General,Medium
+"hi team, unexpected charge, please resolve today",Billing,Medium
+"please help, screen freezes, when possible",Technical,Low
+"hello, need policy details, need help soon",General,Medium
+"hello, incorrect payment, when possible",Billing,Low
+"good morning, refund not received, please resolve today",Billing,Medium
+"hi team, app keeps crashing, need help soon",Technical,Medium
+"good morning, wrong invoice, no hurry",Billing,Low
+"good morning, app keeps crashing, need help soon",Technical,Medium
+"hi team, upload failed, please resolve today",Technical,Medium
+"hello, cannot log in, need immediate help",Account,High
+"please help, need policy details, please resolve today",General,Medium
+"good morning, server error, need help soon",Technical,Medium
+"hi team, forgot password, need help soon",Account,Medium
+"hi team, need product details, urgent please resolve",General,High
+"hello, wrong item received, need immediate help",Delivery,High
+"good morning, wrong invoice, when possible",Billing,Low
+"hello, page not loading, need immediate help",Technical,High
+"hi team, charged twice, no hurry",Billing,Low
+"good morning, charged twice, when possible",Billing,Low
+"hi team, email not updated, need immediate help",Account,High
+"good morning, account locked, when possible",Account,Low
+"please help, package missing, when possible",Delivery,Low
+"hello, unexpected charge, no hurry",Billing,Low
+"good morning, server error, when possible",Technical,Low
+"hi team, incorrect payment, please resolve today",Billing,Medium
+"hi team, page not loading, when possible",Technical,Low
+"hi team, order delayed, urgent please resolve",Delivery,High
+"hello, cannot log in, no hurry",Account,Low
+"hello, wrong invoice, no hurry",Billing,Low
+"hi team, need policy details, need immediate help",General,High
+"please help, page not loading, when possible",Technical,Low
+"hi team, server error, no hurry",Technical,Low
+"good morning, cannot log in, please resolve today",Account,Medium
+"hello, have a service question, urgent please resolve",General,High
+"please help, delivery failed, need help soon",Delivery,Medium
+"please help, upload failed, when possible",Technical,Low
+"hi team, tracking not updated, urgent please resolve",Delivery,High
+"hello, charged twice, when possible",Billing,Low
+"hello, server error, no hurry",Technical,Low
+"good morning, delivery failed, when possible",Delivery,Low
+"good morning, wrong invoice, urgent please resolve",Billing,High
+"hi team, package missing, need immediate help",Delivery,High
+"hi team, have a service question, urgent please resolve",General,High
+"please help, refund not received, no hurry",Billing,Low
+"good morning, need policy details, when possible",General,Low
+"hello, delivery failed, urgent please resolve",Delivery,High
+"hi team, need policy details, no hurry",General,Low
+"good morning, need contact information, urgent please resolve",General,High
+"hello, wrong item received, please resolve today",Delivery,Medium
+"good morning, order delayed, urgent please resolve",Delivery,High
+"please help, order delayed, need help soon",Delivery,Medium
+"hello, wrong invoice, please resolve today",Billing,Medium
+"good morning, package missing, need immediate help",Delivery,High
+"please help, email not updated, no hurry",Account,Low
+"please help, need subscription information, need help soon",General,Medium
+"good morning, server error, please resolve today",Technical,Medium
+"please help, forgot password, when possible",Account,Low
+"hi team, email not updated, urgent please resolve",Account,High
+"hello, refund not received, need immediate help",Billing,High
+"good morning, forgot password, please resolve today",Account,Medium
+"hello, tracking not updated, please resolve today",Delivery,Medium
+"please help, email not updated, need immediate help",Account,High
+"good morning, incorrect payment, need immediate help",Billing,High
+"hello, package missing, need immediate help",Delivery,High
+"please help, app keeps crashing, no hurry",Technical,Low
+"hello, need policy details, no hurry",General,Low
+"hello, wrong item received, when possible",Delivery,Low
+"hello, password reset failed, no hurry",Account,Low
+"hi team, package missing, urgent please resolve",Delivery,High
+"hello, package missing, when possible",Delivery,Low
+"please help, incorrect payment, no hurry",Billing,Low
+"hi team, password reset failed, need help soon",Account,Medium
+"hi team, forgot password, please resolve today",Account,Medium
+"please help, need policy details, need immediate help",General,High
+"good morning, delivery failed, please resolve today",Delivery,Medium
+"good morning, need contact information, please resolve today",General,Medium
+"hi team, need subscription information, please resolve today",General,Medium
+"hi team, forgot password, when possible",Account,Low
+"hello, need product details, need immediate help",General,High
+"hi team, account locked, no hurry",Account,Low
+"hi team, order delayed, when possible",Delivery,Low
+"hi team, wrong item received, urgent please resolve",Delivery,High
+"hello, need contact information, need immediate help",General,High
+"hi team, unexpected charge, urgent please resolve",Billing,High
+"hello, need contact information, urgent please resolve",General,High
+"good morning, app keeps crashing, when possible",Technical,Low
+"please help, need contact information, no hurry",General,Low
+"please help, email not updated, need help soon",Account,Medium
+"hello, need product details, when possible",General,Low
+"hello, password reset failed, please resolve today",Account,Medium
+"hello, delivery failed, no hurry",Delivery,Low
+"hi team, tracking not updated, no hurry",Delivery,Low
+"hi team, account locked, urgent please resolve",Account,High
+"please help, unexpected charge, no hurry",Billing,Low
+"hi team, order delayed, need help soon",Delivery,Medium
+"please help, upload failed, need immediate help",Technical,High
+"hello, package missing, urgent please resolve",Delivery,High
+"good morning, unexpected charge, need immediate help",Billing,High
+"hi team, package missing, need help soon",Delivery,Medium
+"please help, screen freezes, need immediate help",Technical,High
+"please help, cannot log in, please resolve today",Account,Medium
+"hi team, need subscription information, when possible",General,Low
+"please help, need policy details, when possible",General,Low
+"good morning, tracking not updated, no hurry",Delivery,Low
+"good morning, charged twice, need immediate help",Billing,High
+"good morning, have a service question, please resolve today",General,Medium
+"please help, password reset failed, need immediate help",Account,High
+"hi team, server error, need immediate help",Technical,High
+"good morning, need product details, no hurry",General,Low
+"hello, email not updated, need immediate help",Account,High
+"good morning, incorrect payment, need help soon",Billing,Medium
+"hi team, package missing, no hurry",Delivery,Low
+"good morning, account locked, urgent please resolve",Account,High
+"hello, server error, need help soon",Technical,Medium
+"good morning, package missing, no hurry",Delivery,Low
+"hi team, need contact information, no hurry",General,Low
+"good morning, wrong item received, when possible",Delivery,Low
+"hello, wrong invoice, need immediate help",Billing,High
+"please help, refund not received, when possible",Billing,Low
+"hello, screen freezes, please resolve today",Technical,Medium
+"hi team, need contact information, need help soon",General,Medium
+"hi team, upload failed, urgent please resolve",Technical,High
+"hi team, unexpected charge, need help soon",Billing,Medium
+"hi team, refund not received, when possible",Billing,Low
+"good morning, charged twice, please resolve today",Billing,Medium
+"hi team, need product details, no hurry",General,Low
+"please help, wrong invoice, when possible",Billing,Low
+"please help, need product details, when possible",General,Low
+"hello, app keeps crashing, need help soon",Technical,Medium
+"hi team, password reset failed, no hurry",Account,Low
+"hi team, need subscription information, need help soon",General,Medium
+"good morning, need subscription information, when possible",General,Low
+"hi team, delivery failed, need immediate help",Delivery,High
+"hello, password reset failed, when possible",Account,Low
+"hello, need product details, no hurry",General,Low
+"please help, unexpected charge, urgent please resolve",Billing,High
+"hello, refund not received, urgent please resolve",Billing,High
+"please help, account locked, when possible",Account,Low
+"good morning, refund not received, when possible",Billing,Low
+"hi team, need product details, need help soon",General,Medium
+"please help, forgot password, need immediate help",Account,High
+"please help, account locked, please resolve today",Account,Medium
+"hi team, app keeps crashing, when possible",Technical,Low
+"hi team, email not updated, when possible",Account,Low
+"good morning, need contact information, need immediate help",General,High
+"hi team, screen freezes, urgent please resolve",Technical,High
+"hi team, need product details, please resolve today",General,Medium
+"please help, app keeps crashing, urgent please resolve",Technical,High
+"good morning, upload failed, need immediate help",Technical,High
+"please help, order delayed, no hurry",Delivery,Low
+"hello, page not loading, no hurry",Technical,Low
+"good morning, screen freezes, when possible",Technical,Low
+"good morning, screen freezes, need immediate help",Technical,High
+"good morning, account locked, need immediate help",Account,High
+"hello, need policy details, please resolve today",General,Medium
+"good morning, app keeps crashing, please resolve today",Technical,Medium
+"hi team, charged twice, urgent please resolve",Billing,High
+"hello, need subscription information, when possible",General,Low
+"hi team, forgot password, urgent please resolve",Account,High
+"hi team, page not loading, urgent please resolve",Technical,High
+"good morning, page not loading, need help soon",Technical,Medium
+"hello, need contact information, please resolve today",General,Medium
+"good morning, password reset failed, please resolve today",Account,Medium
+"good morning, need policy details, need help soon",General,Medium
+"please help, screen freezes, no hurry",Technical,Low
+"good morning, incorrect payment, urgent please resolve",Billing,High
+"hi team, refund not received, need help soon",Billing,Medium
+"please help, wrong invoice, need immediate help",Billing,High
+"hi team, cannot log in, urgent please resolve",Account,High
+"hello, order delayed, no hurry",Delivery,Low
+"please help, wrong item received, urgent please resolve",Delivery,High
+"please help, refund not received, need immediate help",Billing,High
+"hello, package missing, no hurry",Delivery,Low
+"please help, need contact information, need help soon",General,Medium
+"hi team, server error, please resolve today",Technical,Medium
+"good morning, have a service question, need immediate help",General,High
+"hi team, need contact information, urgent please resolve",General,High
+"hello, server error, urgent please resolve",Technical,High
+"hello, tracking not updated, urgent please resolve",Delivery,High
+"good morning, need subscription information, need immediate help",General,High
+"hello, unexpected charge, need immediate help",Billing,High
+"hello, refund not received, when possible",Billing,Low
+"please help, page not loading, need immediate help",Technical,High
+"hi team, cannot log in, when possible",Account,Low
+"good morning, page not loading, no hurry",Technical,Low
+"please help, need contact information, please resolve today",General,Medium
+"please help, screen freezes, need help soon",Technical,Medium
+"good morning, have a service question, when possible",General,Low
+"hello, need subscription information, no hurry",General,Low
+"hello, need subscription information, urgent please resolve",General,High
+"please help, password reset failed, please resolve today",Account,Medium
+"hello, email not updated, need help soon",Account,Medium
+"hi team, cannot log in, need immediate help",Account,High
+"hi team, screen freezes, please resolve today",Technical,Medium
+"hello, need subscription information, need immediate help",General,High
+"hello, order delayed, urgent please resolve",Delivery,High
+"hi team, unexpected charge, no hurry",Billing,Low
+"please help, upload failed, please resolve today",Technical,Medium
+"hello, upload failed, need help soon",Technical,Medium
+"please help, need policy details, no hurry",General,Low
+"good morning, password reset failed, need help soon",Account,Medium
+"please help, need product details, urgent please resolve",General,High
+"hi team, wrong invoice, need immediate help",Billing,High
+"hello, order delayed, please resolve today",Delivery,Medium
+"good morning, wrong item received, need help soon",Delivery,Medium
+"please help, tracking not updated, when possible",Delivery,Low
+"hi team, wrong item received, please resolve today",Delivery,Medium
+"hello, delivery failed, need help soon",Delivery,Medium
+"hello, email not updated, when possible",Account,Low
+"hi team, tracking not updated, please resolve today",Delivery,Medium
+"hello, page not loading, when possible",Technical,Low
+"good morning, package missing, please resolve today",Delivery,Medium
+"hi team, upload failed, when possible",Technical,Low
+"hello, forgot password, please resolve today",Account,Medium
+"hello, forgot password, no hurry",Account,Low
+"hi team, app keeps crashing, no hurry",Technical,Low
+"please help, have a service question, no hurry",General,Low
+"please help, password reset failed, no hurry",Account,Low
+"hello, account locked, when possible",Account,Low
+"good morning, wrong item received, please resolve today",Delivery,Medium
+"hi team, upload failed, need help soon",Technical,Medium
+"good morning, wrong invoice, please resolve today",Billing,Medium
+"hello, incorrect payment, urgent please resolve",Billing,High
+"hello, wrong item received, urgent please resolve",Delivery,High
+"good morning, account locked, please resolve today",Account,Medium
+"hello, forgot password, need help soon",Account,Medium
+"hi team, wrong invoice, need help soon",Billing,Medium
+"please help, need subscription information, need immediate help",General,High
+"hello, upload failed, need immediate help",Technical,High
+"please help, wrong item received, no hurry",Delivery,Low
+"please help, wrong invoice, need help soon",Billing,Medium
+"please help, screen freezes, urgent please resolve",Technical,High
+"hello, need policy details, urgent please resolve",General,High
+"good morning, unexpected charge, urgent please resolve",Billing,High
+"please help, page not loading, urgent please resolve",Technical,High
+"good morning, package missing, when possible",Delivery,Low
+"please help, tracking not updated, need help soon",Delivery,Medium
+"good morning, screen freezes, urgent please resolve",Technical,High
+"hi team, have a service question, no hurry",General,Low
+"hi team, refund not received, no hurry",Billing,Low
+"please help, wrong invoice, please resolve today",Billing,Medium
+"please help, order delayed, please resolve today",Delivery,Medium
+"hi team, incorrect payment, need help soon",Billing,Medium
+"please help, server error, when possible",Technical,Low
+"please help, forgot password, please resolve today",Account,Medium
+"hi team, refund not received, need immediate help",Billing,High
+"please help, cannot log in, no hurry",Account,Low
+"please help, need contact information, need immediate help",General,High
+"hello, wrong item received, no hurry",Delivery,Low
+"good morning, page not loading, need immediate help",Technical,High
+"please help, forgot password, no hurry",Account,Low
+"please help, page not loading, please resolve today",Technical,Medium
+"please help, forgot password, need help soon",Account,Medium
+"hello, incorrect payment, need immediate help",Billing,High
+"please help, need product details, need help soon",General,Medium
+"hello, account locked, need help soon",Account,Medium
+"good morning, page not loading, when possible",Technical,Low
+"hello, server error, please resolve today",Technical,Medium
+"good morning, forgot password, when possible",Account,Low
+"hi team, forgot password, need immediate help",Account,High
+"hi team, screen freezes, need immediate help",Technical,High
+"good morning, incorrect payment, when possible",Billing,Low
+"hi team, have a service question, need help soon",General,Medium
+"hello, account locked, urgent please resolve",Account,High
+"hi team, incorrect payment, urgent please resolve",Billing,High
+"hello, wrong invoice, urgent please resolve",Billing,High
+"good morning, refund not received, need immediate help",Billing,High
+"hi team, need subscription information, no hurry",General,Low
+"please help, upload failed, need help soon",Technical,Medium
+"hi team, app keeps crashing, please resolve today",Technical,Medium
+"hello, cannot log in, please resolve today",Account,Medium
+"hello, have a service question, when possible",General,Low
+"good morning, need product details, need immediate help",General,High
+"please help, tracking not updated, need immediate help",Delivery,High
+"hello, package missing, need help soon",Delivery,Medium
+"hi team, have a service question, please resolve today",General,Medium
+"hello, wrong invoice, need help soon",Billing,Medium
+"hi team, cannot log in, need help soon",Account,Medium
+"please help, have a service question, when possible",General,Low
+"good morning, charged twice, no hurry",Billing,Low
+"hi team, page not loading, please resolve today",Technical,Medium
+"good morning, order delayed, please resolve today",Delivery,Medium
+"please help, server error, no hurry",Technical,Low
+"please help, need contact information, when possible",General,Low
+"please help, forgot password, urgent please resolve",Account,High
+"please help, app keeps crashing, need immediate help",Technical,High
+"hello, delivery failed, when possible",Delivery,Low
+"hello, have a service question, need immediate help",General,High
+"hello, account locked, please resolve today",Account,Medium
+"please help, page not loading, need help soon",Technical,Medium
+"please help, account locked, no hurry",Account,Low
+"good morning, password reset failed, no hurry",Account,Low
+"good morning, order delayed, need help soon",Delivery,Medium
+"please help, have a service question, please resolve today",General,Medium
+"please help, tracking not updated, no hurry",Delivery,Low
+"hello, order delayed, when possible",Delivery,Low
+"good morning, upload failed, need help soon",Technical,Medium
+"good morning, package missing, urgent please resolve",Delivery,High
+"hi team, package missing, please resolve today",Delivery,Medium
+"good morning, cannot log in, when possible",Account,Low
+"please help, upload failed, no hurry",Technical,Low
+"hello, password reset failed, urgent please resolve",Account,High
+"hi team, tracking not updated, need immediate help",Delivery,High
+"good morning, need policy details, please resolve today",General,Medium
+"hi team, delivery failed, urgent please resolve",Delivery,High
+"good morning, screen freezes, need help soon",Technical,Medium
+"hi team, charged twice, need immediate help",Billing,High
+"hi team, server error, urgent please resolve",Technical,High
+"hi team, screen freezes, need help soon",Technical,Medium
+"good morning, email not updated, need immediate help",Account,High
+"please help, incorrect payment, please resolve today",Billing,Medium
+"please help, need contact information, urgent please resolve",General,High
+"hi team, wrong item received, when possible",Delivery,Low
+"hello, need contact information, need help soon",General,Medium
+"hi team, account locked, need immediate help",Account,High
+"hi team, wrong invoice, please resolve today",Billing,Medium
+"hi team, need subscription information, urgent please resolve",General,High
+"good morning, account locked, no hurry",Account,Low
+"hi team, server error, when possible",Technical,Low
+"hi team, refund not received, please resolve today",Billing,Medium
+"good morning, email not updated, urgent please resolve",Account,High
+"good morning, need contact information, no hurry",General,Low
+"please help, package missing, need help soon",Delivery,Medium
+"hi team, password reset failed, when possible",Account,Low
+"hi team, password reset failed, need immediate help",Account,High
+"good morning, charged twice, need help soon",Billing,Medium
+"hi team, order delayed, please resolve today",Delivery,Medium
+"hello, unexpected charge, please resolve today",Billing,Medium
+"please help, wrong item received, need help soon",Delivery,Medium
+"hello, app keeps crashing, when possible",Technical,Low
+"hi team, tracking not updated, when possible",Delivery,Low
+"please help, order delayed, when possible",Delivery,Low
+"please help, email not updated, please resolve today",Account,Medium
+"please help, unexpected charge, need help soon",Billing,Medium
+"good morning, need policy details, no hurry",General,Low
+"good morning, upload failed, no hurry",Technical,Low
+"good morning, server error, need immediate help",Technical,High
+"hello, incorrect payment, please resolve today",Billing,Medium
+"good morning, upload failed, when possible",Technical,Low
+"please help, email not updated, when possible",Account,Low
+"hello, app keeps crashing, no hurry",Technical,Low
+"please help, charged twice, no hurry",Billing,Low
+"hi team, wrong invoice, when possible",Billing,Low
+"please help, need subscription information, please resolve today",General,Medium
+"good morning, wrong item received, urgent please resolve",Delivery,High
+"please help, delivery failed, urgent please resolve",Delivery,High
+"good morning, app keeps crashing, urgent please resolve",Technical,High
+"good morning, cannot log in, need immediate help",Account,High
+"hello, screen freezes, urgent please resolve",Technical,High
+"hello, need subscription information, need help soon",General,Medium
+"good morning, refund not received, need help soon",Billing,Medium
+"hi team, account locked, please resolve today",Account,Medium
+"hello, screen freezes, when possible",Technical,Low
+"good morning, order delayed, no hurry",Delivery,Low
+"hello, package missing, please resolve today",Delivery,Medium
+"please help, app keeps crashing, please resolve today",Technical,Medium
+"good morning, delivery failed, urgent please resolve",Delivery,High
+"hi team, wrong invoice, no hurry",Billing,Low
+"good morning, email not updated, when possible",Account,Low
+"hello, forgot password, need immediate help",Account,High
+"hello, upload failed, urgent please resolve",Technical,High
+"hi team, delivery failed, no hurry",Delivery,Low
+"good morning, wrong invoice, need immediate help",Billing,High
+"hello, refund not received, need help soon",Billing,Medium
+"good morning, delivery failed, need immediate help",Delivery,High
+"hello, server error, need immediate help",Technical,High
+"good morning, need subscription information, urgent please resolve",General,High
+"please help, wrong item received, please resolve today",Delivery,Medium
+"hi team, password reset failed, please resolve today",Account,Medium
+"hello, need contact information, when possible",General,Low
+"good morning, unexpected charge, when possible",Billing,Low
+"please help, need product details, no hurry",General,Low
+"please help, wrong item received, when possible",Delivery,Low
+"please help, have a service question, need help soon",General,Medium
+"please help, charged twice, need help soon",Billing,Medium
+"hello, page not loading, urgent please resolve",Technical,High
+"hi team, need policy details, please resolve today",General,Medium
+"good morning, server error, no hurry",Technical,Low
+"hello, wrong invoice, when possible",Billing,Low
+"hi team, app keeps crashing, urgent please resolve",Technical,High
+"hi team, charged twice, need help soon",Billing,Medium
+"please help, cannot log in, when possible",Account,Low
+"hello, forgot password, urgent please resolve",Account,High
+"please help, order delayed, need immediate help",Delivery,High
+"hi team, incorrect payment, no hurry",Billing,Low
+"please help, need subscription information, no hurry",General,Low
+"hello, app keeps crashing, please resolve today",Technical,Medium
+"please help, package missing, urgent please resolve",Delivery,High
+"please help, unexpected charge, please resolve today",Billing,Medium
+"hello, incorrect payment, need help soon",Billing,Medium
+"good morning, order delayed, need immediate help",Delivery,High
+"hi team, password reset failed, urgent please resolve",Account,High
+"please help, package missing, please resolve today",Delivery,Medium
+"hello, need product details, urgent please resolve",General,High
+"please help, server error, need help soon",Technical,Medium
+"please help, password reset failed, need help soon",Account,Medium
+"good morning, password reset failed, urgent please resolve",Account,High
